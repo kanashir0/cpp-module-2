@@ -1,0 +1,8 @@
+## Files
+.vscode/
+*.o
+obj/
+
+## Binaries
+fixed
+u_fixed
